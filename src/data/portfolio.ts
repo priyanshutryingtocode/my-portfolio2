@@ -258,8 +258,8 @@ export const experience: TimelineItem[] = [
     organization: 'HCLTech',
     duration: 'May 2025 - June 2025',
     details: [
-      'Worked on a LangChain-powered RAG pipeline for tabular CSV data, integrating retrieval mechanisms, prompt engineering, and LLM orchestration to answer complex natural-language queries with structured, source-grounded responses.',
-      'Benchmarked 3 transformer models (Llama, Mistral, DeepSeek) across 10+ configurations of temperature, top-k, and top-p using Hugging Face and Ollama, producing a comparative report on generation quality and inference latency to guide model selection.',
+      'Built an Order Assistant for e-commerce using LangChain, Streamlit, and Supabase that resolves natural-language order queries (“Where is my order?”) by order ID, email, phone, or name, with conversation context retention and a quick-lookup sidebar.',
+      'Created a locally hosted RAG agent with Llama 3.2 using Ollama that answers questions over PDFs and CSVs; ran open models via Hugging Face Transformers and experimented with prompts and temperature/top-k/top-p sampling',
     ],
   },
 ];
