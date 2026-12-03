@@ -67,7 +67,7 @@ export const skillGroups: SkillGroup[] = [
 ];
 
 export const projects: Project[] = [
-    {
+  {
     title: 'Spark',
     description:
       'A web application that matches companies/brands with social media creators and customers/prospects based on campaign requirements, audience demographics, and engagement metrics.',
@@ -85,14 +85,31 @@ export const projects: Project[] = [
     githubUrl: 'https://github.com/priyanshutryingtocode/kinorbia',
     featured: true,
   },
-    {
+  {
+    title: 'MedSec AI',
+    description:
+      'Voice agent for clinical appointment booking and management, made using Python, WebRTC, PipeCat and Gemini.',
+    tags: ['Python', 'React', 'Voice AI'],
+    liveUrl: 'https://med-sec-rho.vercel.app/',
+    githubUrl: 'https://github.com/priyanshutryingtocode/MedSec',
+    featured: true,
+  },
+  {
+    title: 'Environmental Sound Classification',
+    description:
+      'A deep learning project that classifies sounds into various classes based on visual spectrogram characteristics',
+    tags: ['Python', 'Deep Learning', 'Jupyter'],
+    liveUrl: 'https://es-d3438eb0c9d640c38cbe34d106f62a87.ecs.ap-southeast-2.on.aws/',
+    githubUrl: 'https://github.com/priyanshutryingtocode/Asteroid-Class-Prediction'
+  },
+  {
     title: 'AI Order Assistance Chatbot',
     description:
       'A Gemini, LangChain, and Supabase chatbot that retrieves order details and gives real-time customer support through a Streamlit interface.',
     tags: ['Python', 'Supabase', 'LangChain'],
     liveUrl: 'https://orderstatusassistant.streamlit.app/',
     githubUrl: 'https://github.com/priyanshutryingtocode/ChatbotProject',
-    featured: true,
+    featured: false,
   },
   {
     title: 'Reseldia',
@@ -237,7 +254,7 @@ export const education: TimelineItem[] = [
     organization: 'Indian Institute of Information Technology, Sri City',
     duration: 'August 2023 - Present',
     details: [
-      'Current CGPA: 8.5',
+      'Current CGPA: 8.48',
       'Relevant coursework includes Data Structures and Algorithms, OOPs, Pattern Recognition, and Computer Networks.',
     ],
   },
@@ -249,8 +266,8 @@ export const experience: TimelineItem[] = [
     organization: 'Silvertouch Technologies Ltd',
     duration: 'May 2026 - June 2026',
     details: [
-      'Contributed to client-facing React/Angular/TypeScript applications within a cross-functional team, building 10+ components and services (including multi-lingual translations, carousel image galleries and responsive grids), along with debugging production issues.',
-      'Utilised RESTful APIs, bridging frontend interfaces with backend data services and ensuring reliable data flow; reduced application load time by 30% through strategic implementation of lazy loading for larger media (like videos).',
+      'Contributed to client-facing React/Angular/TypeScript applications within a cross-functional team, building 6+ components and services (including multi-lingual translations, carousel image galleries and responsive grids), along with debugging production issues.',
+      'Utilised RESTful APIs, bridging frontend interfaces with backend data services and ensuring reliable data flow; reduced application load time by an average of 20% through strategic implementation of lazy loading for larger media (like videos).',
     ],
   },
   {
